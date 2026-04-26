@@ -3,6 +3,7 @@
   <ul class="nav-links">
     <li><a href="#about" [class.active]="activeSection() === 'about'">About</a></li>
     <li><a href="#skills" [class.active]="activeSection() === 'skills'">Skills</a></li>
+    <li><a href="#education" [class.active]="activeSection() === 'education'">Education</a></li>
     <li><a href="#experience" [class.active]="activeSection() === 'experience'">Experience</a></li>
     <li><a href="#projects" [class.active]="activeSection() === 'projects'">Projects</a></li>
     <li><a href="#contact" [class.active]="activeSection() === 'contact'">Contact</a></li>
@@ -19,6 +20,7 @@
 <ul class="nav-mobile" [class.open]="menuOpen()">
   <li><a href="#about" (click)="menuOpen.set(false)">About</a></li>
   <li><a href="#skills" (click)="menuOpen.set(false)">Skills</a></li>
+  <li><a href="#education" (click)="menuOpen.set(false)">Education</a></li>
   <li><a href="#experience" (click)="menuOpen.set(false)">Experience</a></li>
   <li><a href="#projects" (click)="menuOpen.set(false)">Projects</a></li>
   <li><a href="#contact" (click)="menuOpen.set(false)">Contact</a></li>
@@ -60,7 +62,7 @@
           <li>HTML5 &amp; CSS</li>
           <li>JavaScript</li>
           <li>Bootstrap</li>
-          <li>Query</li>
+          <li>jQuery</li>
         </ul>
       </div>
       <div class="skill-card">
@@ -78,6 +80,26 @@
           <li>Testing &amp; Debugging</li>
         </ul>
       </div>
+    </div>
+  </section>
+
+  <section id="education" class="section reveal">
+    <h2 class="section-title">Education</h2>
+    <div class="section-content timeline">
+      <article class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <h3>Bhakta Kavi Narsinh Mehta University, Junagadh</h3>
+          <span class="timeline-meta">Bachelor of Science, Chemistry, 8.38 CGPA · June 2019 – April 2023</span>
+        </div>
+      </article>
+      <article class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <h3>3RI Technologies, Pune</h3>
+          <span class="timeline-meta">Full Stack Python Training Certificate · August 2022 – June 2023</span>
+        </div>
+      </article>
     </div>
   </section>
 
