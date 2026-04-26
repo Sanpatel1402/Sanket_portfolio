@@ -13,7 +13,7 @@ export class App {
 
   constructor() {
     afterNextRender(() => {
-      const sections = ['top', 'about', 'skills', 'experience', 'projects', 'contact'];
+      const sections = ['top', 'about', 'skills', 'education', 'experience', 'projects', 'contact'];
       const observer = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
