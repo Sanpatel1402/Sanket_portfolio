@@ -7,7 +7,8 @@
     <li><a href="#projects" [class.active]="activeSection() === 'projects'">Projects</a></li>
     <li><a href="#contact" [class.active]="activeSection() === 'contact'">Contact</a></li>
   </ul>
-  <button class="nav-toggle" [class.is-open]="menuOpen()" type="button" aria-label="Toggle menu" aria-expanded="menuOpen()" (click)="menuOpen.set(!menuOpen())">
+  <button class="nav-toggle" [class.is-open]="menuOpen()" type="button" aria-label="Toggle menu"
+    aria-expanded="menuOpen()" (click)="menuOpen.set(!menuOpen())">
     <span></span>
     <span></span>
     <span></span>
@@ -25,7 +26,7 @@
 
 <main>
   <header id="top" class="hero">
-    <h1 class="hero-title"><span class="name-brand">Sanket Patel</span></h1>
+    <h1 class="hero-title"><span class="name-brand">Sanket Hirani</span></h1>
     <p class="hero-subtitle">Professional Portfolio</p>
     <a href="#about" class="hero-cta">Explore</a>
     <div class="hero-scroll" aria-hidden="true">
@@ -37,13 +38,15 @@
     <h2 class="section-title">About Me</h2>
     <div class="section-content about-content">
       <p>
-        I'm a passionate professional dedicated to delivering high-quality work and continuous growth.
-        With a strong foundation in technology and a drive for excellence, I strive to create meaningful
-        impact in every project I undertake.
+        I am a full stack developer, and I am looking for a challenging role in a reputable organization to utilize my
+        technical, database, and Web development skills for the growth of the organization as well as to enhance my
+        knowledge about new trends in the IT sector.
       </p>
       <p>
-        When I'm not working, I enjoy staying current with industry trends, contributing to open source,
-        and connecting with like-minded professionals. I'm always open to new opportunities and collaborations.
+        To leverage my expertise in .NET development, modern frameworks, and full-stack technologies to design,
+        develop, and optimize scalable and user-centric web applications. I aim to contribute to a dynamic team by
+        delivering high-quality code, innovative solutions, and efficient system integrations, while continuously
+        enhancing my technical skills and driving business success.
       </p>
     </div>
   </section>
@@ -54,17 +57,17 @@
       <div class="skill-card">
         <h3>Frontend</h3>
         <ul>
-          <li>Angular</li>
-          <li>TypeScript / JavaScript</li>
-          <li>HTML5 &amp; CSS / SCSS</li>
-          <li>Responsive Design</li>
+          <li>HTML5 &amp; CSS</li>
+          <li>JavaScript</li>
+          <li>Bootstrap</li>
+          <li>Query</li>
         </ul>
       </div>
       <div class="skill-card">
         <h3>Backend</h3>
         <ul>
-          <li>Node.js</li>
-          <li>REST APIs</li>
+          <li>C#</li>
+          <li>Python</li>
           <li>Databases</li>
         </ul>
       </div>
@@ -72,7 +75,6 @@
         <h3>Tools &amp; Practices</h3>
         <ul>
           <li>Git &amp; CI/CD</li>
-          <li>Agile / Scrum</li>
           <li>Testing &amp; Debugging</li>
         </ul>
       </div>
@@ -85,25 +87,14 @@
       <article class="timeline-item">
         <div class="timeline-marker"></div>
         <div class="timeline-content">
-          <h3>Role Title</h3>
-          <span class="timeline-meta">Company Name · 2022 – Present</span>
-          <p>Brief description of responsibilities and achievements in this role.</p>
-        </div>
-      </article>
-      <article class="timeline-item">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-          <h3>Previous Role</h3>
-          <span class="timeline-meta">Previous Company · 2020 – 2022</span>
-          <p>Key contributions and outcomes from this position.</p>
-        </div>
-      </article>
-      <article class="timeline-item">
-        <div class="timeline-marker"></div>
-        <div class="timeline-content">
-          <h3>Earlier Role</h3>
-          <span class="timeline-meta">Earlier Company · 2018 – 2020</span>
-          <p>Responsibilities and learnings from this experience.</p>
+          <h3>Full Stack .NET Developer</h3>
+          <span class="timeline-meta">BRV WEBTECH · October 2023 – Present</span>
+          <p>• Designed, developed, and maintained web applications using ASP.NET MVC, C#.</p>
+          <p>• Designed responsive, HTML, CSS, jQuery, Json, and JavaScript framework such as Bootstrap.</p>
+          <p>• Built and deployed web applications using the .NET framework and SQL Server.</p>
+          <p>• Researched and implemented new technologies to modernize legacy systems, reducing technical
+            debt.</p>
+
         </div>
       </article>
     </div>
@@ -113,19 +104,35 @@
     <h2 class="section-title">Projects</h2>
     <div class="section-content projects-grid">
       <article class="project-card">
-        <h3>Project One</h3>
-        <p>Short description of the project, technologies used, and impact.</p>
-        <span class="project-link project-link-placeholder">Coming soon</span>
+        <h3>Jeweler Shop Manage Web Application</h3>
+        <p>• Designed and implemented a web-based management system using ASP.NET MVC and C# to
+          streamline inventory tracking, sales, and customer management for a jewelry shop.</p>
+        <p>• Built and optimized an SQL Server database to handle stock catalogs, customer records, and
+          transaction histories, secure and efficient data storage.</p>
+        <p>• Implemented billing systems with tax calculations, discount management, and receipt generation
+          for seamless transactions. </p>
+        <p>• Ensured secure access with ASP.NET, providing different roles for administrators, sales staff, and
+          customers.</p>
+        <p>• Developed customizable dashboards and reports for sales trends, inventory status, and customer
+          insights, aiding business decision-making.</p>
       </article>
       <article class="project-card">
-        <h3>Project Two</h3>
-        <p>Brief overview of the project scope and your role in delivering it.</p>
-        <span class="project-link project-link-placeholder">Coming soon</span>
+        <h3>Employee Management Web Application</h3>
+        <p>• Designed and implemented a scalable employee management system using ASP.NET MVC, C#,
+          and handle employee records, and attendance tracking.</p>
+        <p>• Built an intuitive and responsive user interface using Bootstrap, ensuring seamless user experience
+          across devices.</p>
+        <p>• Designed and optimized relational databases using SQL Server to store and retrieve employee
+          data efficiently.</p>
       </article>
       <article class="project-card">
-        <h3>Project Three</h3>
-        <p>Summary of the problem solved and the solution implemented.</p>
-        <span class="project-link project-link-placeholder">Coming soon</span>
+        <h3>E-Commercial Website</h3>
+        <p>• users can register and login. Users can buy and add to cart items. Users can add and manage
+          items in the cart.</p>
+        <p>• Created a responsive front-end using Django templates, HTML5, CSS3, and JavaScript, enhancing
+          user experience across all devices.</p>
+        <p>• Enabled advanced product filtering, sorting, and search functionalities with Django ORM and
+          python for faster and accurate results.</p>
       </article>
     </div>
   </section>
@@ -135,14 +142,16 @@
     <div class="section-content contact-content">
       <p>I'd love to hear from you. Reach out for opportunities, collaborations, or just to say hello.</p>
       <div class="contact-links">
-        <a href="mailto:sanket&#64;example.com" class="contact-link">Email</a>
-        <a href="https://linkedin.com/in/sanketpatel" target="_blank" rel="noopener noreferrer" class="contact-link">LinkedIn</a>
-        <a href="https://github.com/sanketpatel" target="_blank" rel="noopener noreferrer" class="contact-link">GitHub</a>
+        <a href="mailto:sankethirani1402&#64;gmail.com" class="contact-link">Email</a>
+        <a href="https://www.linkedin.com/in/sankethirani" target="_blank" rel="noopener noreferrer"
+          class="contact-link">LinkedIn</a>
+        <a href="https://github.com/Sanpatel1402" target="_blank" rel="noopener noreferrer"
+          class="contact-link">GitHub</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer class="footer">
-  <p>&copy; {{ currentYear() }} <span class="name-brand">Sanket Patel</span>. All rights reserved.</p>
+  <p>&copy; {{ currentYear() }} <span class="name-brand">Sanket Hirani</span>. All rights reserved.</p>
 </footer>
